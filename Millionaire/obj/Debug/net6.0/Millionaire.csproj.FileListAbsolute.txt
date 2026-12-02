@@ -1,0 +1,14 @@
+D:\Уник\OOP\Lab 2\Lab2\Millionaire\bin\Debug\net6.0\Millionaire.exe
+D:\Уник\OOP\Lab 2\Lab2\Millionaire\bin\Debug\net6.0\Millionaire.deps.json
+D:\Уник\OOP\Lab 2\Lab2\Millionaire\bin\Debug\net6.0\Millionaire.runtimeconfig.json
+D:\Уник\OOP\Lab 2\Lab2\Millionaire\bin\Debug\net6.0\Millionaire.dll
+D:\Уник\OOP\Lab 2\Lab2\Millionaire\bin\Debug\net6.0\Millionaire.pdb
+D:\Уник\OOP\Lab 2\Lab2\Millionaire\obj\Debug\net6.0\Millionaire.GeneratedMSBuildEditorConfig.editorconfig
+D:\Уник\OOP\Lab 2\Lab2\Millionaire\obj\Debug\net6.0\Millionaire.AssemblyInfoInputs.cache
+D:\Уник\OOP\Lab 2\Lab2\Millionaire\obj\Debug\net6.0\Millionaire.AssemblyInfo.cs
+D:\Уник\OOP\Lab 2\Lab2\Millionaire\obj\Debug\net6.0\Millionaire.csproj.CoreCompileInputs.cache
+D:\Уник\OOP\Lab 2\Lab2\Millionaire\obj\Debug\net6.0\Millionaire.dll
+D:\Уник\OOP\Lab 2\Lab2\Millionaire\obj\Debug\net6.0\refint\Millionaire.dll
+D:\Уник\OOP\Lab 2\Lab2\Millionaire\obj\Debug\net6.0\Millionaire.pdb
+D:\Уник\OOP\Lab 2\Lab2\Millionaire\obj\Debug\net6.0\Millionaire.genruntimeconfig.cache
+D:\Уник\OOP\Lab 2\Lab2\Millionaire\obj\Debug\net6.0\ref\Millionaire.dll

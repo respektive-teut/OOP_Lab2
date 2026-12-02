@@ -1,0 +1,14 @@
+D:\Уник\OOP\Lab 2\Lab2\NumberTriangle\bin\Debug\net6.0\NumberTriangle.exe
+D:\Уник\OOP\Lab 2\Lab2\NumberTriangle\bin\Debug\net6.0\NumberTriangle.deps.json
+D:\Уник\OOP\Lab 2\Lab2\NumberTriangle\bin\Debug\net6.0\NumberTriangle.runtimeconfig.json
+D:\Уник\OOP\Lab 2\Lab2\NumberTriangle\bin\Debug\net6.0\NumberTriangle.dll
+D:\Уник\OOP\Lab 2\Lab2\NumberTriangle\bin\Debug\net6.0\NumberTriangle.pdb
+D:\Уник\OOP\Lab 2\Lab2\NumberTriangle\obj\Debug\net6.0\NumberTriangle.GeneratedMSBuildEditorConfig.editorconfig
+D:\Уник\OOP\Lab 2\Lab2\NumberTriangle\obj\Debug\net6.0\NumberTriangle.AssemblyInfoInputs.cache
+D:\Уник\OOP\Lab 2\Lab2\NumberTriangle\obj\Debug\net6.0\NumberTriangle.AssemblyInfo.cs
+D:\Уник\OOP\Lab 2\Lab2\NumberTriangle\obj\Debug\net6.0\NumberTriangle.csproj.CoreCompileInputs.cache
+D:\Уник\OOP\Lab 2\Lab2\NumberTriangle\obj\Debug\net6.0\NumberTriangle.dll
+D:\Уник\OOP\Lab 2\Lab2\NumberTriangle\obj\Debug\net6.0\refint\NumberTriangle.dll
+D:\Уник\OOP\Lab 2\Lab2\NumberTriangle\obj\Debug\net6.0\NumberTriangle.pdb
+D:\Уник\OOP\Lab 2\Lab2\NumberTriangle\obj\Debug\net6.0\NumberTriangle.genruntimeconfig.cache
+D:\Уник\OOP\Lab 2\Lab2\NumberTriangle\obj\Debug\net6.0\ref\NumberTriangle.dll

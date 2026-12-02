@@ -1,0 +1,14 @@
+D:\Уник\OOP\Lab 2\Lab2\Calculator\bin\Debug\net6.0\Calculator.exe
+D:\Уник\OOP\Lab 2\Lab2\Calculator\bin\Debug\net6.0\Calculator.deps.json
+D:\Уник\OOP\Lab 2\Lab2\Calculator\bin\Debug\net6.0\Calculator.runtimeconfig.json
+D:\Уник\OOP\Lab 2\Lab2\Calculator\bin\Debug\net6.0\Calculator.dll
+D:\Уник\OOP\Lab 2\Lab2\Calculator\bin\Debug\net6.0\Calculator.pdb
+D:\Уник\OOP\Lab 2\Lab2\Calculator\obj\Debug\net6.0\Calculator.GeneratedMSBuildEditorConfig.editorconfig
+D:\Уник\OOP\Lab 2\Lab2\Calculator\obj\Debug\net6.0\Calculator.AssemblyInfoInputs.cache
+D:\Уник\OOP\Lab 2\Lab2\Calculator\obj\Debug\net6.0\Calculator.AssemblyInfo.cs
+D:\Уник\OOP\Lab 2\Lab2\Calculator\obj\Debug\net6.0\Calculator.csproj.CoreCompileInputs.cache
+D:\Уник\OOP\Lab 2\Lab2\Calculator\obj\Debug\net6.0\Calculator.dll
+D:\Уник\OOP\Lab 2\Lab2\Calculator\obj\Debug\net6.0\refint\Calculator.dll
+D:\Уник\OOP\Lab 2\Lab2\Calculator\obj\Debug\net6.0\Calculator.pdb
+D:\Уник\OOP\Lab 2\Lab2\Calculator\obj\Debug\net6.0\Calculator.genruntimeconfig.cache
+D:\Уник\OOP\Lab 2\Lab2\Calculator\obj\Debug\net6.0\ref\Calculator.dll
